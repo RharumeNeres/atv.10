@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Borel&family=Inconsolata:wght@200..900&display=swap');
+
+:root {
+  /* Cores */
+  --primary-color: #C9CDCF;
+  --secondary-color: #E4004B;
+  --tertiary-color: #ED775A;
+  --white-color: #ffffff;
+
+  --primary-source: 'Borel', sans-serif;
+  --secondary-source: 'Inconsolata', monospace;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0; 
+  background: var(--primary-color);
+  color: #333;
+  font-family: var(--primary-source);
+}
+
+main {
+  flex: 1;
+}
+
+h1 {
+  color: #222;
+  margin: 20px 0;
+  text-align: center;
+  font-family: var(--primary-source);
+}
+
+#posts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.post {
+  background: var(--white-color);
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  font-family: var(--secondary-source);
+}
+
+.post:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.post img {
+  width: 100%;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+form {
+  max-width: 400px;
+  margin: 0 auto 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input, textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: var(--secondary-source);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background: var(--secondary-color);
+  color: var(--white-color);
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: var(--tertiary-color);
+}
+
+#msg, #msgDelete {
+  text-align: center;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+header {
+  background: var(--secondary-color);
+  padding: 10px;
+  border-radius: 8px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--white-color);
+  font-weight: bold;
+  font-size: 20px;
+  transition: color 0.2s ease;
+}
+
+nav a:hover {
+  color: #FFD700;
+}
+
+footer {
+  background-color: var(--secondary-color);
+  color: var(--white-color);
+  text-align: center;
+  font-size: 18px;
+  padding: 20px 10px;
+  border-radius: 8px 8px 0 0;
+}
